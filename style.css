@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(218, 204, 204);
+    margin: 0;
+    padding: 0;
+}
+.imagename {
+    font-size: medium;
+    font-weight: bold;
+    color: teal;
+    text-align: center;
+}
+#footwear {
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bold;
+    color: teal;
+    margin-top: 10px;
+}
